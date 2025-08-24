@@ -26,7 +26,19 @@
 - **Base rate:** ~0.17% fraud.
 - **Target:** `Class` (1 = fraud, 0 = non-fraud).
 
-> You can download via Kaggle or use a public mirror in Colab. See the notebook for one-line download options.
+> You can download via Kaggle 
+
+---
+## Data (manual download)
+
+This project uses the **Credit Card Fraud** dataset from Kaggle.
+
+1. Open the dataset page:  
+   https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+2. Sign in to Kaggle and accept the dataset terms if prompted.
+3. Download the archive (`creditcardfraud.zip`) and extract `creditcard.csv`.
+4. Place the file at: `data/creditcard.csv`.
+
 
 ---
 
